@@ -60,7 +60,7 @@ export default function Footer() {
 
         {/* Copyright */}
         <p className="text-center text-sm md:text-base text-muted-foreground">
-          Diseñado y desarrollado con ❤️ por{" "}
+          Diseñado y desarrollado por{" "}
           <Link
             href="/"
             rel="noopener noreferrer"

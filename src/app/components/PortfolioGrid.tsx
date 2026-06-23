@@ -14,6 +14,8 @@ import pixelaventure from "../../../public/projects/pixelaventure.gif"
 import blog from "../../../public/projects/blog.png"
 import Azul from "../../../public/projects/Azul.png"
 import BlackSun from "../../../public/projects/blacksun-logo.png"
+import AuthPage from "../../../public/projects/auth-page.png"
+import EconomicoPet from "../../../public/projects/economicopet.png"
 
 // Definición de la interfaz para los proyectos
 interface Project {
@@ -33,6 +35,45 @@ interface Project {
 const projects: Project[] = [
   {
     id: 1,
+    title: "AUTH. - Ecommerce",
+    description: "Sitio web de comercio electrónico con sistema de autenticación, carrito de compras, facturacion automaticas en arca y pasarela de pago integrada.",
+    shortDescription: "Sistema ERP + Ecommerce",
+    imageUrl: AuthPage,
+    category: "Ecommerce",
+    url: "https://authformen.com/",
+    technologies: ["Next.js", "Fastify", "VPS", "Prisma", "PostgresSQL"],
+    year: "2025 - Actualidad",
+    status: "En Producción",
+    featured: true,
+  },
+  {
+    id: 2,
+    title: "EconomicoPet - Ecommerce",
+    description: "Sitio web de comercio electrónico con sistema de autenticación, carrito de compras, facturacion automaticas en arca y pasarela de pago integrada.",
+    shortDescription: "Sistema ERP + Ecommerce",
+    imageUrl: EconomicoPet,
+    category: "Ecommerce",
+    url: "https://economicopet.com/",
+    technologies: ["Next.js", "Fastify", "VPS", "Prisma", "PostgresSQL"],
+    year: "2025 - Actualidad",
+    status: "Finalizado",
+    featured: true,
+  },
+  {
+    id: 3,
+    title: "Industria Mendopleg S.A.",
+    description: "Sitio web corporativo para empresa industrial, con diseño elegante y funcionalidades de catálogo de productos interactivo.",
+    shortDescription: "Sitio web corporativo industrial",
+    imageUrl: mendoplegImg,
+    category: "Web Design",
+    url: "https://mendopleg.com.ar/",
+    technologies: ["HTML", "CSS", "JavaScript", "Responsive Design"],
+    year: "2024",
+    status: "Completado",
+    featured: true,
+  },
+  {
+    id: 4,
     title: "Azul - IA",
     description: "Desarrollando junto al Laboratorio de Polo TIC, una red neuronal meteorológica predictiva para análisis de datos climáticos en tiempo real.",
     shortDescription: "Red Neuronal Meteorológica - Predictiva",
@@ -45,7 +86,7 @@ const projects: Project[] = [
     featured: false,
   },
   {
-    id: 2,
+    id: 5,
     title: "BlackSun - Project",
     description: "Formé parte del equipo BlackSun, un proyecto innovador que busca captar agua de las nubes mediante un globo atmosférico a 8.000 metros de altura. Me desempeñé como desarrollador FullStack, implementando una API RESTful con Node.js, Express y PostgreSQL. Desarrollé un sistema de autenticación con JWT, integración con servicios externos mediante Axios y estructuré el backend aplicando buenas prácticas como arquitectura en capas, middlewares y validaciones. También colaboré en el desarrollo del frontend con React. El trabajo fue realizado en equipo, con control de versiones en GitHub y enfoque en la entrega de un MVP funcional. El proyecto obtuvo el primer puesto a nivel provincial y el octavo lugar a nivel nacional entre 131 propuestas en el Rally Latinoamericano de Innovación 2024, destacándose por su impacto tecnológico y ambiental.",
     shortDescription: "Plataforma web con diseño minimalista",
@@ -58,7 +99,7 @@ const projects: Project[] = [
     featured: false,
   },
   {
-    id: 3,
+    id: 6,
     title: "Blog Personal",
     description: "Blog personal con sistema de gestión de contenido, diseño responsive y optimización SEO para mejorar la visibilidad en buscadores.",
     shortDescription: "Blog personal con CMS integrado",
@@ -71,7 +112,7 @@ const projects: Project[] = [
     featured: false,
   },
   {
-    id: 4,
+    id: 7,
     title: "Ubuntu - Móvil",
     description: "Aplicación móvil desarrollada con React.js y Material UI, integrada con APIs REST para gestión de datos en tiempo real.",
     shortDescription: "App móvil con React.js y Material UI",
@@ -81,23 +122,10 @@ const projects: Project[] = [
     technologies: ["React.js", "Material UI", "APIs REST"],
     year: "2024",
     status: "Completado",
-    featured: true,
+    featured: false,
   },
   {
-    id: 5,
-    title: "Industria Mendopleg S.A.",
-    description: "Sitio web corporativo para empresa industrial, con diseño elegante y funcionalidades de catálogo de productos interactivo.",
-    shortDescription: "Sitio web corporativo industrial",
-    imageUrl: mendoplegImg,
-    category: "Web Design",
-    url: "https://mendopleg.netlify.app/",
-    technologies: ["HTML", "CSS", "JavaScript", "Responsive Design"],
-    year: "2024",
-    status: "Completado",
-    featured: true,
-  },
-  {
-    id: 6,
+    id: 8,
     title: "PixelAventure - Game",
     description: "Videojuego 2D desarrollado en Unity con mecánicas de plataformas y aventura, disponible en itch.io para jugadores casuales.",
     shortDescription: "Videojuego 2D de plataformas en Unity",
@@ -107,7 +135,7 @@ const projects: Project[] = [
     technologies: ["Unity", "C#", "Game Design", "2D Graphics"],
     year: "2023",
     status: "Completado",
-    featured: true,
+    featured: false,
   },
 ]
 
@@ -203,11 +231,10 @@ export default function EnhancedPortfolio() {
             <button
               key={category}
               onClick={() => setFilter(category)}
-              className={`px-3 py-1.5 md:px-4 md:py-2 rounded-full text-xs md:text-sm font-medium transition-all duration-300 ${
-                filter === category
-                  ? "bg-emerald-500 text-white shadow-lg scale-105"
-                  : "bg-secondary text-muted-foreground hover:bg-emerald-500/10 hover:text-emerald-500"
-              }`}
+              className={`px-3 py-1.5 md:px-4 md:py-2 rounded-full text-xs md:text-sm font-medium transition-all duration-300 ${filter === category
+                ? "bg-emerald-500 text-white shadow-lg scale-105"
+                : "bg-secondary text-muted-foreground hover:bg-emerald-500/10 hover:text-emerald-500"
+                }`}
             >
               {category}
             </button>
@@ -246,9 +273,8 @@ export default function EnhancedPortfolio() {
                 <div className="absolute top-3 right-3">
                   <Badge
                     variant="secondary"
-                    className={`bg-gradient-to-r ${
-                      categoryColors[project.category] || "from-gray-500 to-gray-600"
-                    } text-white border-none`}
+                    className={`bg-gradient-to-r ${categoryColors[project.category] || "from-gray-500 to-gray-600"
+                      } text-white border-none`}
                   >
                     {project.category}
                   </Badge>
@@ -348,9 +374,8 @@ export default function EnhancedPortfolio() {
                   <h3 className="text-xl md:text-2xl font-bold text-foreground">{selectedProject.title}</h3>
                   <Badge
                     variant="secondary"
-                    className={`bg-gradient-to-r ${
-                      categoryColors[selectedProject.category] || "from-gray-500 to-gray-600"
-                    } text-white border-none`}
+                    className={`bg-gradient-to-r ${categoryColors[selectedProject.category] || "from-gray-500 to-gray-600"
+                      } text-white border-none`}
                   >
                     {selectedProject.category}
                   </Badge>
