@@ -226,7 +226,7 @@ export default function Hero() {
                         <div className="absolute -bottom-1 -right-1 w-16 h-16 sm:w-20 sm:h-20 bg-blue-500/10 rounded-full blur-xl pointer-events-none" />
                         <div className="relative w-[100px] h-[100px] sm:w-[250px] sm:h-[250px] md:w-[300px] md:h-[300px] lg:w-[350px] lg:h-[350px] rounded-full overflow-hidden border-4 border-emerald-500/20 shadow-lg sm:shadow-xl hover:scale-105 transition-transform duration-300">
                             <Image
-                                src="/logo2.png"
+                                src="/foto-carnet-oller.png"
                                 alt="Foto de perfil de Esteban Oller"
                                 width={500}
                                 height={500}
